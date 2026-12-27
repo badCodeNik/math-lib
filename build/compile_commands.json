@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/nikita/projects/cpp-homework/math-library/build",
+  "command": "/usr/bin/c++  -I/Users/nikita/projects/cpp-homework/math-library/include  -arch arm64 -o CMakeFiles/math_tests.dir/tests/main.cpp.o -c /Users/nikita/projects/cpp-homework/math-library/tests/main.cpp",
+  "file": "/Users/nikita/projects/cpp-homework/math-library/tests/main.cpp",
+  "output": "CMakeFiles/math_tests.dir/tests/main.cpp.o"
+}
+]

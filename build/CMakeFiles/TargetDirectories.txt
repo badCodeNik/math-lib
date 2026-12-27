@@ -1,0 +1,3 @@
+/Users/nikita/projects/cpp-homework/math-library/build/CMakeFiles/math_tests.dir
+/Users/nikita/projects/cpp-homework/math-library/build/CMakeFiles/edit_cache.dir
+/Users/nikita/projects/cpp-homework/math-library/build/CMakeFiles/rebuild_cache.dir
